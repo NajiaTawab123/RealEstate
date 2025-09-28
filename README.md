@@ -27,7 +27,7 @@ Lucide Icons
 Google Maps Embed
 
 ⚙️ Setup
-git clone https://github.com/NajiaTawab123/Real-Estate.git
+git : https://github.com/NajiaTawab123/Real-Estate.git
 cd Real-Estate
 npm install
 npm run dev
